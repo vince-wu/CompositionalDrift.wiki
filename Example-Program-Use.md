@@ -17,3 +17,5 @@ What the program does per simulation is initialize the first monomer for each of
 
 Let's now click "Simulate" to see if the results make sense:
 
+<a href="http://imgur.com/6M1Qvl4"><img src="http://i.imgur.com/6M1Qvl4.png" title="source: imgur.com" /></a>
+
