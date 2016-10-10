@@ -8,6 +8,6 @@ CompositionalDrift is a program that simulates RAFT polymer growth using the [Ma
 - Read the FAQ
 - Look over documentation for the config file
 
-# **Downloads**
+# Downloads
 
 The latest release of CompositionalDrift is [v1.2-beta](https://github.com/shinyxspoon/CompositionalDrift/releases/tag/v1.2-beta) and is currently only available for the Windows OS. 
