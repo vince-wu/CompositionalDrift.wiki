@@ -21,4 +21,7 @@ When the program first runs, you will be prompted to enter the number of unique 
 - **Monomer X Ratio:** These are weight ratios which determine the initial amount of each unique monomer; they do not have to add up to 100
 - **Constants:** These are the relative reactivity coefficients of each unique monomer to one another. For example, if the 2-1 constant is 0, that means monomer 1 has no chance of binding to monomer 2. It is important to note that these values are relative to one another.
 
+Once you have filled in all inputs, press "Simulate" to run the simulation. The program will randomly calculate polymer compositions based on input values, graph them, and display a visualization. It will also output the polymers synthesized represented as an array of numbers into a text file called polymerArray. You can test different inputs by simply changing the values and pressing "Simulate" again. If you want to change the number of unique monomers in the system, press "Back"
+- Note: pressing "Simulate" recalculates the polymer compositions from scratch (even if you did change anything), and write over the polymerArray.txt file. If you need the file remember to save it somewhere else first before pressing "Simulate" again!
+
 
