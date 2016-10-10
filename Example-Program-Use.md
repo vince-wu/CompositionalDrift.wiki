@@ -19,3 +19,10 @@ Let's now click "Simulate" to see if the results make sense:
 
 <a href="http://imgur.com/sq3tfgr"><img src="http://i.imgur.com/sq3tfgr.png" title="source: imgur.com" /></a>
 
+We're mostly going to be looking at the Polymer Visualization section, as that gives us the most intuitive idea of what's going on. Each row represents one polymer and each colored square represents a monomer (you will notice that rows are 100 squares long - the exact length of each polymer chain). If we use the legend and remember the coefficients we inputted earlier, we should expect to see that Monomer 1 (blue) should almost never be right after Monomer 2 (green). And indeed, only at the very end (the program forces polymers to be grown to the expected length) do we see a blue square appearing after a green square. Additionally, we expect based on the large 1-3 constant that Monomer 3 (orange) appears very frequently after Monomer 1 (blue). With a quick inspection, we can confirm that this indeed is the case. 
+
+Now for a look at the graph. We notice that monomers 1 and 3 have average occurrences of around 4, while monomer 2 has an average occurrence of around 2. This is expected since the y-axis is normalized to the number of simulations. In each simulation, there are 10 polymer chains being formed. Since monomers 1 and 3 account for 40% of the starting monomer pool and polymer 2 accounts only for 20%, the observed values of 4, 2 and 4 monomer occurrences for monomers 1,2 and 3 makes sense. 
+
+The program also has an option to graph by the percentage of each monomer remaining. This serves as an accurate graph of the relative concentration of each monomer as a function of the reaction coordinate due to the fact that we are simulating RAFT polymerization:
+
+<a href="http://imgur.com/1oDXyJ1"><img src="http://i.imgur.com/1oDXyJ1.png" title="source: imgur.com" /></a>
