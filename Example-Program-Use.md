@@ -5,7 +5,7 @@ This is a sample run through of Compositional Drift to clarify how the program w
 
 After running the .exe file, I input "4" as my monomer system of choice:
 
-<a href="http://imgur.com/TaXRTmy"><img src="http://i.imgur.com/TaXRTmy.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/4f2h9au"><img src="http://i.imgur.com/4f2h9au.png" title="source: imgur.com" /></a>
 
 Next, the program prompts for a number of inputs (default settings can be adjusted in the config.txt file:
 
