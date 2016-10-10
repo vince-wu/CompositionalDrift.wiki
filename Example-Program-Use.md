@@ -26,3 +26,8 @@ Now for a look at the graph. We notice that monomers 1 and 3 have average occurr
 The program also has an option to graph by the percentage of each monomer remaining. This serves as an accurate graph of the relative concentration of each monomer as a function of the reaction coordinate due to the fact that we are simulating RAFT polymerization:
 
 <a href="http://imgur.com/1oDXyJ1"><img src="http://i.imgur.com/1oDXyJ1.png" title="source: imgur.com" /></a>
+
+One final thing: if you want to graph the raw data yourself, the polymer array output is found in the polymerArray.txt file, which should be in the program's home directory. Each polymer is surrounded by square brackets '[]':
+
+<a href="http://imgur.com/JrDh1t8"><img src="http://i.imgur.com/JrDh1t8.png" title="source: imgur.com" /></a>
+
