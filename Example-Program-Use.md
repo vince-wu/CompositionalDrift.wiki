@@ -31,3 +31,4 @@ One final thing: if you want to graph the raw data yourself, the polymer array o
 
 <a href="http://imgur.com/JrDh1t8"><img src="http://i.imgur.com/JrDh1t8.png" title="source: imgur.com" /></a>
 
+We're now done! Hopefully this tutorial helps you understand more of how Compositional Drift works. If you have any further questions, make sure to check out the other documentations available on the wiki! 
