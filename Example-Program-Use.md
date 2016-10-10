@@ -9,5 +9,5 @@ After running the .exe file, I input "4" as my monomer system of choice:
 
 Next, the program prompts for a number of inputs (default settings can be adjusted in the config.txt file:
 
-http://imgur.com/yFhBAsD
+<a href="http://imgur.com/yFhBAsD"><img src="http://i.imgur.com/yFhBAsDb.png" title="source: imgur.com" /></a>
 
