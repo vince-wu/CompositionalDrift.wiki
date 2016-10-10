@@ -1,2 +1,0 @@
-# Introduction
-## Download and Installation
