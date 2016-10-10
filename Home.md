@@ -6,7 +6,7 @@ CompositionalDrift is a program that simulates RAFT polymer growth using the [Ma
 # Documentation
 - Manual for v1.2-beta is found [here](https://github.com/shinyxspoon/CompositionalDrift/wiki/Compositional-Drift-User-Manual)
 - Look over an [example run through of the program](https://github.com/shinyxspoon/CompositionalDrift/wiki/Example-Program-Use)
-- Read the FAQ
+- Read the [FAQ](https://github.com/shinyxspoon/CompositionalDrift/wiki/FAQs)
 - Refer to the config documentation
 
 # Downloads
