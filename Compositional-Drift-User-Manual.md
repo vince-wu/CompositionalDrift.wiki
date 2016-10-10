@@ -12,11 +12,13 @@ Download the correct zip file for your system [here](https://github.com/shinyxsp
 
 When the program first runs, you will be prompted to enter the number of unique monomers. The program can perform simulations up to a 7-monomer system. After you click "enter", the program will prompt you to enter several more inputs about the system before it can perform a simulation:
 
-- Number of simulations: this is the number of times the program will simulate a pool of starting monomers
-- Number of polymers to show: this is the number of polymers the program will visualize when it finished performing the simulation (1-12 rows)
-- Graph Monomer Occurrences: Selecting this option will graph the average number of occurrences of each unique monomer per simulation batch as a function of the reaction coordinate
-- Graph Percentage Monomer: Selecting this option will graph the average percentage of the each unique monomer remaining as a function of the reaction coordinate
-- Total Starting Monomers: this sets the size of each pool of monomers to be simulated; the starting number of each unique monomer is calculated using this number in addition to monomer ratios
-- RAFT to Monomers Ratio: The stoichiometric ratio of RAFT agent to total monomers; this decides the length of each polymer
-- 
+- **Number of simulations:** this is the number of times the program will simulate a pool of starting monomers
+- **Number of polymers to show:** this is the number of polymers the program will visualize when it finished performing the simulation (1-12 rows)
+- **Graph Monomer Occurrences:** Selecting this option will graph the average number of occurrences of each unique monomer per simulation batch as a function of the reaction coordinate
+- **Graph Percentage Monomer:** Selecting this option will graph the average percentage of the each unique monomer remaining as a function of the reaction coordinate
+- **Total Starting Monomers:** this sets the size of each pool of monomers to be simulated; the starting number of each unique monomer is calculated using this number in addition to monomer ratios
+- **RAFT to Monomers Ratio:** The stoichiometric ratio of RAFT agent to total monomers; this decides the length of each polymer
+- **Monomer X Ratio:** These are weight ratios which determine the initial amount of each unique monomer; they do not have to add up to 100
+- **Constants:** These are the relative reactivity coefficients of each unique monomer to one another. For example, if the 2-1 constant is 0, that means monomer 1 has no chance of binding to monomer 2. It is important to note that these values are relative to one another.
+
 
