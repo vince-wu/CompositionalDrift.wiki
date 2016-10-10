@@ -9,6 +9,6 @@ After running the .exe file, I input "3" as my monomer system of choice:
 
 Next, the program prompts for a number of inputs (default settings can be adjusted in the config.txt file):
 
-<a href="http://imgur.com/fawHn6A"><img src="http://i.imgur.com/fawHn6A.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/M1DxUYC"><img src="http://i.imgur.com/M1DxUYC.png" title="source: imgur.com" /></a>
 
 According to my inputs, each batch will consist of 1000 monomers: 400 of monomer 1, 400 of monomer 2, and 200 of monomer 3. Since the RAFT to Monomers ratio is 0.01, each polymer will be 1/0.01 = 100 monomers long, resulting in 10 polymers per simulation batch. Taking a look at relative reactivity ratios, we can see that since the 2-1 constant is 0, monomer 1 will almost never bind to monomer 2. Additionally, since the 1-3 ratio (10) is much larger than the other ratios, we expect monomer 3 to bind very often to monomer 1. We will be able to confirm this with the polymer visualization. 
