@@ -6,6 +6,6 @@ and add to/ modify it.
 
 # For Developers
 - Instructions for how to run the application locally through Python can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/User-Manual)
-- A quick overview of the codebase can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/User-Manual)
+- A quick overview of the codebase can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/Developing-with-Python)
 
 
