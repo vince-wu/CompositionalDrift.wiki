@@ -1,4 +1,4 @@
-### Running Locally with Python 
+### Instructions
 
 * Download and install Python 3.5+
 
