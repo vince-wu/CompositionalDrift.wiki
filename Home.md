@@ -5,7 +5,7 @@ and add to/ modify it.
 <img src="https://i.imgur.com/rzFIXei.png" title="source: imgur.com" />
 
 # For Developers
-- Instructions for how to run the application locally through Python can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/User-Manual)
+- Instructions for how to run the application locally through Python can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/Running-with-Python)
 - A quick overview of the codebase can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/Developing-with-Python)
 
 
