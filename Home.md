@@ -1,14 +1,11 @@
 # About this Program
-CompositionalDrift is a program that simulates RAFT polymer growth using the [Mayo Lewis Equation](https://en.wikipedia.org/wiki/Mayo%E2%80%93Lewis_equation) and the [Monte Carlo Method](https://en.wikipedia.org/wiki/Monte_Carlo_method).
+Compositional Drift is a program that simulates RAFT polymer growth using the [Mayo Lewis Equation](https://en.wikipedia.org/wiki/Mayo%E2%80%93Lewis_equation) and the [Monte Carlo Method](https://en.wikipedia.org/wiki/Monte_Carlo_method). It is an open-source project and you are welcome clone the code base
+and add to/ modify it.
 
 <img src="https://i.imgur.com/rzFIXei.png" title="source: imgur.com" />
 
-# Documentation
-- Manual for v1.2-beta is found [here](https://github.com/shinyxspoon/CompositionalDrift/wiki/User-Manual)
-- Look over an [example run through of the program](https://github.com/shinyxspoon/CompositionalDrift/wiki/Example-Program-Use)
-- Read the [FAQ](https://github.com/shinyxspoon/CompositionalDrift/wiki/FAQs)
-- Refer to the [config documentation](https://github.com/shinyxspoon/CompositionalDrift/wiki/Config-Documentation)
+# For Developers
+- Instructions for how to run the application locally through Python can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/User-Manual)
+- A quick overview of the codebase can be found [here](https://github.com/vince-wu/CompositionalDrift/wiki/User-Manual)
 
-# Downloads
 
-The latest release of CompositionalDrift is [v1.2-beta](https://github.com/shinyxspoon/CompositionalDrift/releases/tag/v1.2-beta) and is currently only available for the Windows OS. 
