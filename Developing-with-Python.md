@@ -1,6 +1,5 @@
-### Developing with Python
 
-#### Overview
+### Overview
 
 The purpose of the main file, `polymerApp.py`, is to call functions based on user input. All function calls are stored in 
 the `/modules` directory. To interface with GUI signals such as button presses, clicks, and user inputs, you should modify `polymerApp.py`. To modify current functions to control events such as simulation, graphing, and polymer analysis, you should modify files within `/modules`. 
@@ -19,7 +18,7 @@ The program's GUI is built with the free **PyQt5** module. Static UI elements we
 
 You should now be able to freely modify and add to the program. Below is a breakdown of what each file does to help you understand the code base.
 
-#### File Breakdown
+### File Breakdown
 
 - `polymerApp.py`: main file, calls on all other files/ modules
 
