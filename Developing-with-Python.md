@@ -12,7 +12,7 @@ The program's GUI is built with the free **PyQt5** module. Static UI elements we
 
 - To convert the '.ui' file into a usable `.py` module, save `MainForm.ui` and run the following command:
 
-`pyuic5 Mainform.ui -o module/MainForm.py`
+`pyuic5 MainForm.ui -o module/MainForm.py`
 
 - This will update the already existing `MainForm.py` file in `\modules` with your changes.
 
